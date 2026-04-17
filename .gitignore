@@ -87,6 +87,10 @@ web/build/
 # TypeScript build info
 *.tsbuildinfo
 
+# Android / Gradle build caches
+android/.gradle/
+android/**/build/
+
 # ============================================
 # Common Output and Cache Directories
 # ============================================
