@@ -289,3 +289,7 @@ celerybeat.pid
 
 # Git worktrees
 .worktrees/
+
+# Android / Gradle build caches
+android/.gradle/
+android/**/build/
